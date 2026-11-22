@@ -5,6 +5,10 @@ light-weight, a toolkit rather than a platform.
 
 [Wu wei is Chinese](http://en.wikipedia.org/wiki/Wu_wei) for "effortless doing".  
 
+## Status
+
+Entirely obsolete. For a more modern Lispy web-framework, see [Way](https://github.com/hyperphor/way)
+
 ## Features
 * Continuation-based AJAX user interfaces
 * Server-side DOM operations (add/remove elements, visual fades, drag and drop)
@@ -14,9 +18,9 @@ light-weight, a toolkit rather than a platform.
 
 ## Examples
 
-May be run at the demo site: [http://wuwei.name](http://wuwei.name)
+May be run at the demo site: [http://wuwei.name](http://wuwei.name) [out of service]
 
-For a real application, take a look at [BioCyc Smart Tables](http://biocyc.org/groups).
+For a real application, take a look at [BioCyc Smart Tables](http://biocyc.org/groups). [still running after many years]
 
 
 ## Credits
